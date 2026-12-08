@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Classic vintage printed shirts. Order online with cash on delivery.">
+<title>Old Soul — Vintage Shirts</title>
+<style>
+:root{--ivory:#f5f1e9;--beige:#e6dccb;--navy:#294763;--rust:#b87350;--ink:#302e2b;--muted:#77736c;--white:#fffdf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Georgia,"Noto Serif Bengali",serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
+.topline{background:var(--navy);color:#fff;text-align:center;padding:9px 12px;font:12px Arial,sans-serif;letter-spacing:.08em}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dcd3c5}
+.logo{font-size:25px;letter-spacing:.18em;font-weight:bold}.logo small{display:block;font:9px Arial,sans-serif;letter-spacing:.28em;text-align:center;margin-top:3px}
+nav a{color:var(--ink);text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.12em;margin-left:25px}
+.hero{max-width:1180px;margin:auto;padding:55px 5% 70px;display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.22em;color:var(--rust);text-transform:uppercase}
+h1{font-size:clamp(42px,5.2vw,68px);font-weight:400;line-height:1.05;margin:18px 0}
+.intro{font-size:16px;line-height:1.9;color:#6e6961;max-width:440px}
+.price-line{display:flex;align-items:center;gap:15px;margin:25px 0}.price{font-size:25px;color:var(--navy)}.old{color:#9b958c;text-decoration:line-through;font:14px Arial}
+.primary{background:var(--navy);color:white;border:0;padding:16px 27px;letter-spacing:.1em;font:12px Arial,sans-serif;text-transform:uppercase;transition:.2s}.primary:hover{background:#1d3448;transform:translateY(-2px)}
+.text-link{color:var(--navy);font:12px Arial,sans-serif;margin-left:18px;text-decoration:none;border-bottom:1px solid #aab4bb;padding-bottom:4px}
+.viewer{background:var(--beige);padding:22px;position:relative;min-width:0}
+.viewer-tag{position:absolute;top:35px;left:36px;background:var(--white);padding:8px 11px;font:10px Arial;letter-spacing:.15em;z-index:2}
+.main-image{height:520px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#e8dfd2}
+.main-image img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .25s;cursor:zoom-in}
+.viewer-controls{display:flex;justify-content:space-between;align-items:center;padding-top:15px;font:11px Arial;color:#615c54}
+.thumbs{display:flex;gap:9px}.thumb{width:53px;height:58px;border:1px solid transparent;padding:2px;background:#f5f1e9}.thumb.active{border-color:var(--navy)}.thumb img{width:100%;height:100%;object-fit:cover}
+.section{padding:75px 7%;}.section.alt{background:#eee7dc}.section-head{text-align:center;margin:0 auto 40px;max-width:600px}.section-head h2{font-size:38px;font-weight:400;margin:10px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:14px}
+.products{max-width:1000px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:25px}.product{background:var(--white);padding:16px;cursor:pointer;border:1px solid transparent;transition:.2s}.product.selected{border-color:var(--navy)}.product img{width:100%;height:340px;object-fit:contain;background:#eee7dc}.product h3{font-size:20px;font-weight:400;margin:17px 0 5px}.product p{font:12px Arial;color:var(--muted);margin:0}
+.details{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.detail-art{background:var(--beige);padding:18px}.detail-art img{width:100%;height:390px;object-fit:contain;mix-blend-mode:multiply}.details h2{font-size:35px;font-weight:400}.details p,.details li{font-size:14px;line-height:1.9;color:#6e6961}.details ul{padding-left:18px}
+.order{max-width:760px;margin:auto;background:var(--white);padding:35px;box-shadow:0 12px 40px #4036290d}.order h2{text-align:center;font-size:34px;font-weight:400;margin:0 0 8px}.order .sub{text-align:center;color:var(--muted);font-size:13px;margin-bottom:28px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font:11px Arial;letter-spacing:.08em;color:#625d55}.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid #ddd4c8;background:#fffdf9;outline:none;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--navy)}form button{grid-column:1/-1;margin-top:8px}
+footer{text-align:center;padding:35px 15px;background:#e9e1d5;color:#777066;font:11px Arial;letter-spacing:.08em}
+.note{font:11px Arial;color:#827a70;line-height:1.6;margin-top:12px}
+@media(max-width:800px){header{padding:0 5%;height:65px}nav a{margin-left:12px;font-size:10px}.hero{grid-template-columns:1fr;gap:28px;padding-top:35px}.hero-copy{order:0}.viewer{order:1}.main-image{height:430px}.section{padding:55px 5%}.details{grid-template-columns:1fr;gap:25px}.detail-art img{height:330px}}
+@media(max-width:520px){nav a:first-child{display:none}.logo{font-size:21px}.hero{padding-left:5%;padding-right:5%}h1{font-size:43px}.main-image{height:350px}.products{gap:10px}.product{padding:8px}.product img{height:220px}.product h3{font-size:16px}.order{padding:22px 16px}form{grid-template-columns:1fr}.field.full,form button{grid-column:auto}.section-head h2{font-size:31px}}
+</style></head>
+<body>
+<div class="topline">A LITTLE NOSTALGIA, A LOT OF CHARACTER · বাংলাদেশে ক্যাশ অন ডেলিভারি</div>
+<header><div class="logo">OLD SOUL<small>VINTAGE CLOTHING</small></div><nav><a href="#collection">COLLECTION</a><a href="#details">DETAILS</a><a href="#order">ORDER</a></nav></header>
+<main>
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow">The vintage edit · 01</div><h1>Wear a story.<br>Make it yours.</h1><p class="intro">সময় পেরিয়ে আসা ক্লাসিক স্টাইলের অনুপ্রেরণায় তৈরি আমাদের ভিনটেজ-ইনস্পায়ার্ড শার্ট। প্রতিদিনের পোশাকে যোগ করুন একটু আলাদা ব্যক্তিত্ব।</p><div class="price-line"><span class="price" id="heroPrice">৳ ১,২৯০</span><span class="old">৳ ১,৫৯০</span></div><button class="primary" onclick="document.querySelector('#order').scrollIntoView({behavior:'smooth'})">অর্ডার করুন</button><a class="text-link" href="#collection">কালেকশন দেখুন</a></div>
+<div class="viewer"><span class="viewer-tag">EDITOR'S PICK</span><div class="main-image"><img id="mainImage" src="images/shirt-white-blue.webp" alt="White and blue vintage printed shirt"></div><div class="viewer-controls"><span>PRODUCT VIEW · FRONT IMAGE</span><div class="thumbs"><button class="thumb active" data-product="white"><img src="images/shirt-white-blue.webp" alt="White blue shirt"></button><button class="thumb" data-product="rust"><img src="images/shirt-rust.webp" alt="Rust shirt"></button></div></div></div>
+</section>
+<section class="section alt" id="collection"><div class="section-head"><div class="eyebrow">Curated for you</div><h2>The collection</h2><p>দুটি আলাদা রঙ, দুটি আলাদা মুড—আপনার পছন্দেরটি বেছে নিন।</p></div>
+<div class="products"><article class="product selected" data-product="white"><img src="images/shirt-white-blue.webp" alt="White and blue printed shirt"><h3>Malta Memories</h3><p>WHITE · BLUE · PRINTED</p></article><article class="product" data-product="rust"><img src="images/shirt-rust.webp" alt="Rust brown vintage shirt"><h3>Rust Heritage</h3><p>RUST · IVORY · DETAIL</p></article></div></section>
+<section class="section" id="details"><div class="details"><div class="detail-art"><img id="detailImage" src="images/shirt-white-blue.webp" alt="Selected vintage shirt"></div><div><div class="eyebrow">The little details</div><h2 id="detailTitle">Malta Memories</h2><p>একটি নজরকাড়া প্রিন্ট, ক্লাসিক কলার এবং সহজে স্টাইল করার মতো ভিনটেজ লুক। জিন্স, চিনো বা ক্যাজুয়াল ট্রাউজারের সঙ্গে মানিয়ে যাবে।</p><ul><li>Short sleeve, button-front style</li><li>Vintage-inspired printed design</li><li>দৈনন্দিন ও ক্যাজুয়াল আউটিংয়ের জন্য</li></ul><p class="note">নোট: কাপড়ের উপাদান, মাপ ও ওয়াশ কেয়ার—বিক্রেতার কাছ থেকে নিশ্চিত তথ্য যোগ করুন।</p><button class="primary" onclick="document.querySelector('#order').scrollIntoView({behavior:'smooth'})">এই শার্টটি অর্ডার করুন</button></div></div></section>
+<section class="section alt" id="order"><div class="order"><h2>Place your order</h2><p class="sub">ফর্মটি পূরণ করুন—অর্ডার কনফার্ম করতে আপনার সঙ্গে যোগাযোগ করা হবে।</p>
+<form id="orderForm">
+<div class="field full"><label>SELECTED SHIRT / শার্ট</label><select id="shirtSelect"><option value="Malta Memories">Malta Memories — White / Blue</option><option value="Rust Heritage">Rust Heritage — Rust / Ivory</option></select></div>
+<div class="field"><label>YOUR NAME / নাম</label><input name="name" required placeholder="আপনার নাম"></div>
+<div class="field"><label>PHONE NUMBER / মোবাইল</label><input name="phone" required inputmode="tel" placeholder="01XXXXXXXXX"></div>
+<div class="field"><label>SIZE / সাইজ</label><select name="size" required><option value="">সাইজ নির্বাচন করুন</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></div>
+<div class="field"><label>QUANTITY / পরিমাণ</label><select name="quantity"><option>1</option><option>2</option><option>3</option></select></div>
+<div class="field full"><label>FULL DELIVERY ADDRESS / সম্পূর্ণ ঠিকানা</label><textarea name="address" rows="3" required placeholder="বাড়ি/রোড, এলাকা, থানা, জেলা"></textarea></div>
+<button class="primary" type="submit">WhatsApp-এ অর্ডার পাঠান</button>
+</form><p class="note">ক্যাশ অন ডেলিভারি (COD) · ডেলিভারি চার্জ ও সময় অর্ডার কনফার্মের সময় জানানো হবে। WhatsApp অর্ডারের জন্য নিচের কোডে আপনার নম্বর বসাতে হবে।</p></div></section>
+</main><footer>OLD SOUL · VINTAGE CLOTHING<br><br>MADE FOR EVERYDAY STORIES</footer>
+<script>
+const products={
+ white:{src:"images/shirt-white-blue.webp",title:"Malta Memories",price:"৳ ১,২৯০"},
+ rust:{src:"images/shirt-rust.webp",title:"Rust Heritage",price:"৳ ১,২৯০"}
+};
+function choose(key){
+ const p=products[key];document.getElementById("mainImage").src=p.src;document.getElementById("mainImage").alt=p.title;
+ document.getElementById("detailImage").src=p.src;document.getElementById("detailTitle").textContent=p.title;
+ document.getElementById("heroPrice").textContent=p.price;document.getElementById("shirtSelect").value=p.title;
+ document.querySelectorAll("[data-product]").forEach(el=>el.classList.toggle("active",el.dataset.product===key));
+ document.querySelectorAll(".product").forEach(el=>el.classList.toggle("selected",el.dataset.product===key));
+}
+document.querySelectorAll("[data-product]").forEach(el=>el.addEventListener("click",()=>choose(el.dataset.product)));
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();const f=new FormData(e.target);
+ const message=`নতুন অর্ডার%0Aশার্ট: ${f.get("shirt")||document.getElementById("shirtSelect").value}%0Aনাম: ${f.get("name")}%0Aমোবাইল: ${f.get("phone")}%0Aসাইজ: ${f.get("size")}%0Aপরিমাণ: ${f.get("quantity")}%0Aঠিকানা: ${f.get("address")}`;
+ const WHATSAPP_NUMBER="8801XXXXXXXXX"; 
+ if(WHATSAPP_NUMBER.includes("X")){alert("প্রথমে script-এর WHATSAPP_NUMBER জায়গায় আপনার WhatsApp নম্বর বসান।");return;}
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,"_blank");
+});
+</script></body></html>
